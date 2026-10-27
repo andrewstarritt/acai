@@ -2,7 +2,7 @@
  *
  * This file is part of the ACAI library.
  *
- * SPDX-FileCopyrightText: 2013-2025  Andrew C. Starritt
+ * SPDX-FileCopyrightText: 2013-2026  Andrew C. Starritt
  * SPDX-License-Identifier: LGPL-3.0-only
  *
  */
@@ -11,6 +11,7 @@
 #define ACAI_CLIENT_TYPES_H
 
 #include <time.h>
+#include <cstdint>
 #include <string>
 #include <vector>
 #include "acai_shared.h"
